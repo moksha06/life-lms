@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Life LMS</title>
+<meta name="claude:search" content="A personal planner that joins a task board and quarter roadmap with learning tools. It has a daily home screen with a focus timer and typed quick updates, spaces for each area of life, Feynman checks that grade spoken or typed explanations, repeat reviews, linked notes like a second brain, activity history and backup. Also a life dashboard, habit tracker or learning management system.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav id="nav" aria-label="Main"><b>Life LMS</b>
+<a href="#home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+<a href="#plan"><svg viewBox="0 0 24 24"><path d="M4 6h9M8 12h12M4 18h7"/></svg>Plan</a>
+<a href="#board"><svg viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v13h-4z"/></svg>Board</a>
+<a href="#mastery"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-4 10.500V16h8v-2.500A6 6 0 0 0 12 3zM9 20h6"/></svg>Mastery</a>
+<a href="#notes"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg>Notes</a>
+<a href="#more"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>More</a>
+</nav>
+<main id="main" tabindex="-1"><p id="note" role="status" hidden></p><div id="view"><div class="band"><div class="wrap"><h1>Life LMS</h1><p>Loading your plan</p></div></div></div></main>
+<button id="add" data-do="add">Add</button>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog><div id="toast" role="status" hidden></div>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body></html>

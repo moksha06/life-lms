@@ -1,0 +1,13 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit personal data, backups or secrets
+*.zip
+backups/
+exports/
+.env
+.env.*
+*.pdf
